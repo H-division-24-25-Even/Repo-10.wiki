@@ -28,19 +28,3 @@ SL.NO | NAMES | REFERENCE LINK | COMPONENTS
 10	Anusha		components involved are Gears, DC motors, Controller, Lego blocks, Hydraulic lifts.
 11			components involved are Gears, DC motors, Controller, Lego blocks, Hydraulic lifts.
 12			Components involved are Gears, DC motors, Sensor
-Pages 11
-Find a page…
-[Home](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki)
-[1. TEAM INFORMATION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/1.-TEAM-INFORMATION)
-[2. GATHERING PERTINENT INFORMATION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/2.-GATHERING-PERTINENT-INFORMATION)
-[3. PROBLEM DEFINITION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/3.-PROBLEM-DEFINITION)
-[4. CONCEPT GENERATION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/4.-CONCEPT-GENERATION)
-[5. CONCEPT EVALUATION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/5.-CONCEPT-EVALUATION)
-[6. VIRTUAL IMPLEMENTATION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/6.-VIRTUAL-IMPLEMENTATION)
-[7. MOTOR SIZING AND BATTERY SELECTION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/7.-MOTOR-SIZING-AND-BATTERY-SELECTION)
-[8. PHYSICAL IMPLEMENTATION](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/8.-PHYSICAL-IMPLEMENTATION)
-[9.SUSTAINABILITY DEVELOPMENT AND MANAGEMENT](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/9.SUSTAINABILITY-DEVELOPMENT-AND-MANAGEMENT)
-[ED worksheet](https://github.com/A-Division-2023-24-Odd/Repo-09/wiki/ED-worksheet)
-Clone this wiki locally
-https://github.com/A-Division-2023-24-Odd/Repo-09.wiki.git
-Footer
