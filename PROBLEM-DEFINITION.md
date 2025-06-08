@@ -14,3 +14,39 @@ SL.NO | Questions | Answers | Objective/Function/Constraints
 9 | what should be the dimensions of the machine | The machine should be 1.5ft X 1.5ft X 1.5ft | Constraint.
 
 
+SL.NO | Objectives.
+-- | --
+1 | The machine should automate the process of dough flatting.
+2 | The machine should be semi-automatic.
+3 | The machine should be portable
+4 | The machine should be User-friendly
+
+
+</body>
+</html>
+1.2 Identifying Client's Objectives
+SL.NO	Objectives.
+1	The machine should automate the process of dough flatting.
+2	The machine should be semi-automatic.
+3	The machine should be portable
+4	The machine should be User-friendly
+Problem definition version 1.1
+Design a semi-automatic dough flatting machine, which should be able to accurately and hygienically flatten the dough according to users desired thickness, it should be small in size (portable) and user friendly.
+
+1.4 Identify constraints
+SL.NO	Constraints.
+1	The machine should Handle atleast 1.5KG of dough
+2	The machine should be less than 5KGs
+3	The machine should be less than 5 cubic-ft.
+Problem definition version 1.2
+Design a semi-automatic dough flatting machine, which should be able to accurately and hygienically flatten the dough according to users desired thickness, it should be small in size (portable) and user friendly. The machine should be able to handle atleast 1.5KGs of dough at a time, it should have safety lock, the machine should weigh less than 5KGs and occupy less than 5 cubic-ft of space.
+
+1.5 Identify Functions.
+SL.NO	Function.
+1	The machine should Handle the dough mixing (pre-made or preparing inside the machine)
+2	The machine should be able to handle the dough balling and placing.
+3	The machine should flatten the dough.
+4	The machine should have User interface
+Problem definition version 1.3
+Design a semi-automatic dough flatting machine, which should be able to accurately and hygienically flatten the dough according to users desired thickness, it should be small in size (portable) and user friendly. The machine should be able to handle atleast 1.5KGs of dough at a time, the machine should weigh less than 5KGs and occupy less than 5 cubic-ft of space. The machine should Handle the dough mixing (pre-made or preparing inside the machine), it should be able to handle the dough balling system and flattening system, the machine should have User interface to alert the user of each step completion and also to take the input from the user.
+
