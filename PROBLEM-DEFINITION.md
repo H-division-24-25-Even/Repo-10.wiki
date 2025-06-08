@@ -16,7 +16,7 @@ SL.NO | Questions | Answers | Objective/Function/Constraints
 
 <html>
 <body>
-1.2 Identifying clint's objectives:
+
 SL.NO | Objectives.
 -- | --
 1 | The machine should automate the process of dough flatting.
