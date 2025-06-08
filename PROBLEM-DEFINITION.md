@@ -16,7 +16,7 @@ SL.NO | Questions | Answers | Objective/Function/Constraints
 
 <html>
 <body>
-
+1.2 Identifying clint's objectives:
 SL.NO | Objectives.
 -- | --
 1 | The machine should automate the process of dough flatting.
@@ -27,5 +27,6 @@ SL.NO | Objectives.
 
 
 Problem definition version 1.1
+
 Design a semi-automatic dough flatting machine, which should be able to accurately and hygienically flatten the dough according to users desired thickness, it should be small in size (portable) and user friendly.
 
