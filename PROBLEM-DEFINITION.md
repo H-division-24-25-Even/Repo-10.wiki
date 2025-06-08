@@ -25,9 +25,7 @@ SL.NO | Objectives.
 3 | The machine should be portable
 4 | The machine should be User-friendly
 
-
-
-Problem definition version 1.1
+**** Problem definition version 1.1
 
 Design a semi-automatic dough flatting machine, which should be able to accurately and hygienically flatten the dough according to users desired thickness, it should be small in size (portable) and user friendly.
 
